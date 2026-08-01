@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# PyInstaller / Build
+build/
+dist/
+*.spec
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Local data (optional to ignore or include sample)
+# todos.json
